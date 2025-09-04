@@ -1,0 +1,9 @@
+
+table,tr,td {
+    border: 5px solid black;
+    border-collapse: collapse;
+}
+td {
+    width: 150px;
+    height: 30px;
+}
